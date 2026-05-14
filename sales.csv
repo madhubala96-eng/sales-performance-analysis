@@ -1,0 +1,10 @@
+Order_ID,order_Date,Customer_Name,Region,Product,Category,Quantity,Price,Total_Sales,Profit,Payment_Mode,Discount,Shipping_Cost,Cost_Price
+od-1001,01-03-2026,Arun kumar,Chennai,Mobiles,Electronics,4,5000000,20000000,1999700,Cash,200,100,4500000
+od-1002,05-03-2026,Raj kumar,South_Chennai,Chairs,Furniture,2,90000,180000,3700,Cash,200,100,88000
+od-1003,07-03-2026,Kamalesh,North_Chennai,Tables,Furniture,3,60000,180000,14800,UPI,100,100,55000
+od-1004,09-03-2026,Parvathy,Karapakkam,Tablets,Electronics,5,4000000,20000000,2499700,UPI,200,100,3500000
+od-1005,11-03-2026,Pavithra,Kattupakkam,Laptops,Electronics,3,1200000,3600000,3299750,Cash,150,100,100000
+od-1006,14-03-2026,Dharani rai,Thiruthani,Bikes,Automobiles,2,1400000,2800000,2559600,Cash,200,200,120000
+od-1007,16-03-2026,Gilbert,Vadapalani,Headphones,Electronics,2,4000,8000,850,UPI,100,50,3500
+od-1008,20-03-2026,Navilan,T-nagar,Books,Others,1,5000,5000,250,UPI,150,100,4500
+od-1009,24-03-2026,Subiksha,Mangadu,Bags,Others,4,2000,8000,1600,UPI,300,100,1500
